@@ -1,0 +1,66 @@
+.movies-section {
+  padding: 2rem;
+  background-color: #000;
+  color: white;
+}
+
+.movies-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.movies-header h2 {
+  font-size: 1.5rem;
+}
+
+.movies-header a {
+  color: #0af;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.movie-card {
+  background-color: #111;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+}
+
+.movie-details {
+  padding: 0.5rem;
+}
+
+.movie-details h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.movie-meta {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: #ccc;
+}
+
+.badge {
+  background-color: #222;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  border: 1px solid #333;
+}

@@ -1,0 +1,38 @@
+.trending-section {
+  padding: 2rem;
+  background-color: #111;
+  color: white;
+}
+
+.trending-section h2 {
+  margin-bottom: 1rem;
+}
+
+.trending-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  scroll-snap-type: x mandatory;
+}
+
+.movie-card {
+  flex: 0 0 auto;
+  width: 150px;
+  scroll-snap-align: start;
+  background-color: #222;
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+}
+
+.movie-card p {
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  color: #ddd;
+}
